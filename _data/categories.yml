@@ -90,3 +90,10 @@
   color: "#7D3C5A"
   intro: "Books, film, music, art and the cultural currents shaping how we see the world and each other."
   subcategories: [books, film, music, art]
+
+- slug: beauty
+  name: "Beauty & Skincare"
+  short: "Beauty"
+  color: "#A23B5E"
+  intro: "Skincare, makeup and self-care explained simply: what products actually do, how to build routines that work, and how to choose well for your skin."
+  subcategories: [skincare, lip-care, makeup, haircare]
